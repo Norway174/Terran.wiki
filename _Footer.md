@@ -1,0 +1,1 @@
+Quick links: [Starbound](http://playstarbound.com/) | [How to install mods](http://community.playstarbound.com/index.php?threads/guide-to-installing-mods-v-1-2.89072/) | [Terrans Forum thread](http://community.playstarbound.com/index.php?resources/terran.2334/)
