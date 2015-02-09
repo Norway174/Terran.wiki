@@ -20,5 +20,5 @@ Even children being forced into a gang just to survive. And struggles to survive
 
 Terran Command however, have dispatched ships to those colonies in attempts to try and restore civilization. And help those less fortunate get into a stable job, and a home.
 
-# The antagonist
-Whatever your background may be. You have signed up for Terran Command. And joined the exploration division. You where given your own starship.
+# The Protagonist
+Whatever your background may be, you have signed up for Terran Command and joined the exploration division where you are given your own starship to contribute to the exploration of the universe.
